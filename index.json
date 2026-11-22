@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-11-17T16:55:25.938Z",
+  "generated": "2026-11-22T06:51:52.151Z",
   "app": {
-    "version": "0.3.24",
-    "published": "2026-11-17T16:55:25.926Z",
-    "notes": "- Add initial server plan for custom TeamSpeak server implementation\n- update Classic TS3 theme with OLED variants and custom background support",
+    "version": "0.3.25",
+    "published": "2026-11-22T06:51:52.142Z",
+    "notes": "",
     "minVersion": "0.3.24",
     "windows": {
-      "file": "app/0.3.24/teamspeak-desktop.exe.gz",
+      "file": "app/0.3.25/teamspeak-desktop.exe.gz",
       "urls": [
-        "https://github.com/northvector/tsdesktop-repo/releases/download/v0.3.24/teamspeak-desktop.exe.gz"
+        "https://github.com/northvector/tsdesktop-repo/releases/download/v0.3.25/teamspeak-desktop.exe.gz"
       ],
-      "sha256": "36d950b8b2c915d2f707ed59e46d28c8cc8c07034008857d8d2abedf7b3680bc",
-      "size": 19246596
+      "sha256": "fc74c35d1c49477b4c5b2e3d9e2a22176c10123ea637159be7781f74519cfc72",
+      "size": 19260441
     }
   },
   "packages": [
