@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-28T14:22:17.286Z",
+  "generated": "2026-11-28T14:49:51.719Z",
   "app": {
     "version": "0.3.26",
     "published": "2026-11-28T14:21:19.458Z",
@@ -404,12 +404,12 @@
       "kind": "plugin",
       "name": "Screen Share",
       "author": "TeamSpeak Desktop examples",
-      "version": "1.4.0",
-      "apiVersion": "1.1",
-      "minApp": "0.3.13",
+      "version": "1.4.1",
+      "apiVersion": "1.6",
+      "minApp": "0.3.26",
       "summary": "Share your screen or camera with your channel",
       "description": "Share your screen and its sound, or your camera, and watch others', in the info panel: you join the room of your TeamSpeak channel (same name and password) through an OmeGa Meet server.",
-      "changelog": "",
+      "changelog": "## 1.4.1\n\n- Show a watched screen share in the game overlay.\n- Choose which screen share to show and adjust its width.\n- Requires TeamSpeak Desktop 0.3.26 or newer.\n",
       "permissions": [
         "ui.menus",
         "ui.panels",
@@ -425,22 +425,22 @@
       "screenshots": [
         "media/omega.screenshare/banner.png"
       ],
-      "file": "packages/omega.screenshare/omega.screenshare-1.4.0.tar.gz",
-      "sha256": "cb066260f3facb3ce4a6d17a1cb83f26ef3a9e6899f83382bb8c4d76fdcf3483",
-      "size": 5240,
-      "updated": "2026-11-08T13:32:07.412Z"
+      "file": "packages/omega.screenshare/omega.screenshare-1.4.1.tar.gz",
+      "sha256": "658a205d22de7cbf025f1bb7843e9db81bb05d190bc2e2013c74fea0e132cb9d",
+      "size": 10240,
+      "updated": "2026-11-28T14:49:51.719Z"
     },
     {
       "id": "ir.northvector.soundboard",
       "kind": "plugin",
       "name": "Soundboard",
       "author": "TeamSpeak Desktop examples",
-      "version": "1.6.0",
-      "apiVersion": "1.0",
-      "minApp": "0.3.8",
+      "version": "1.6.1",
+      "apiVersion": "1.6",
+      "minApp": "0.3.26",
       "summary": "Play sounds into your channel",
-      "description": "Play sounds to your channel with a click or a hotkey, from a window that stays on top. Import many files at once or play one from a web address.",
-      "changelog": "",
+      "description": "Play sounds to your channel with a click or a hotkey, from a window that stays on top. Import or drag in audio files, including MP4, or play one from a web address.",
+      "changelog": "## 1.6.1\n\n- Drag audio files onto the board to add them.\n- Import audio tracks from MP4 files.\n- Requires TeamSpeak Desktop 0.3.26 or newer.\n",
       "permissions": [
         "ui.menus",
         "ui.windows",
@@ -458,10 +458,10 @@
       "screenshots": [
         "media/ir.northvector.soundboard/banner.png"
       ],
-      "file": "packages/ir.northvector.soundboard/ir.northvector.soundboard-1.6.0.tar.gz",
-      "sha256": "cce0cea32a760172b601f4aa531e0e76019adb69e6a5c97dd967efcaaf143f6b",
-      "size": 6153,
-      "updated": "2026-11-14T08:21:53.775Z"
+      "file": "packages/ir.northvector.soundboard/ir.northvector.soundboard-1.6.1.tar.gz",
+      "sha256": "ebd0f32aa7d9c974a18abf94e66b7e24e8dc0fe80102cd0e5768f1628bfdbd8e",
+      "size": 10240,
+      "updated": "2026-11-28T14:49:51.702Z"
     },
     {
       "id": "ir.northvector.watchtogether",
