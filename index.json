@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated": "2026-11-28T14:21:19.470Z",
+  "generated": "2026-11-28T14:22:17.286Z",
   "app": {
     "version": "0.3.26",
     "published": "2026-11-28T14:21:19.458Z",
     "notes": "- add support for overlay stream display and improve audio file handling",
-    "minVersion": "0.3.24",
+    "minVersion": "0.3.26",
     "windows": {
       "file": "app/0.3.26/teamspeak-desktop.exe.gz",
       "urls": [
