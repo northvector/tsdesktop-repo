@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T13:42:03.114Z",
+  "generated": "2026-12-09T13:44:50.506Z",
   "app": {
-    "version": "0.3.26",
-    "published": "2026-11-28T14:21:19.458Z",
-    "notes": "- add support for overlay stream display and improve audio file handling",
-    "minVersion": "0.3.26",
+    "version": "0.3.27",
+    "published": "2026-12-09T13:44:50.496Z",
+    "notes": "- publish soundboard and screenshare updates\n- pass forced release flag",
+    "minVersion": "0.3.27",
     "windows": {
-      "file": "app/0.3.26/teamspeak-desktop.exe.gz",
+      "file": "app/0.3.27/teamspeak-desktop.exe.gz",
       "urls": [
-        "https://github.com/northvector/tsdesktop-repo/releases/download/v0.3.26/teamspeak-desktop.exe.gz"
+        "https://github.com/northvector/tsdesktop-repo/releases/download/v0.3.27/teamspeak-desktop.exe.gz"
       ],
-      "sha256": "b9f08d5ba00a787fc5d3b86a68450c05148ae230a7d0c48b2f975e4f10b0700c",
-      "size": 19294196
+      "sha256": "dc221638791afae75b17a3f4afbe8308343f09399a3f4912be9446941d14693f",
+      "size": 19321698
     }
   },
   "packages": [
