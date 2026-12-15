@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T17:45:49.185Z",
+  "generated": "2026-12-15T20:56:10.281Z",
   "app": {
     "version": "0.3.28",
     "published": "2026-12-15T17:45:49.174Z",
@@ -402,12 +402,12 @@
       "kind": "plugin",
       "name": "Screen Share",
       "author": "TeamSpeak Desktop examples",
-      "version": "1.4.2",
-      "apiVersion": "1.6",
-      "minApp": "0.3.26",
+      "version": "1.5.0",
+      "apiVersion": "1.7",
+      "minApp": "0.3.28",
       "summary": "Share your screen or camera with your channel",
-      "description": "Share your screen and its sound, or your camera, and watch others', in the info panel: you join the room of your TeamSpeak channel (same name and password) through an OmeGa Meet server.",
-      "changelog": "## 1.4.1\n\n- Show a watched screen share in the game overlay.\n- Choose which screen share to show and adjust its width.\n- Requires TeamSpeak Desktop 0.3.26 or newer.\n",
+      "description": "Share your screen or camera through OmeGa Meet. Each TeamSpeak tab keeps its own private channel room, and plugin users in the same channel join automatically.",
+      "changelog": "## 1.5.0\n\n- Keep each TeamSpeak server tab's Meet room and active shares open when switching tabs.\n- Protect automatic channel rooms with generated passwords and let plugin users in the same channel join automatically.\n- Keep optional passwords for rooms created manually.\n\n## 1.4.1\n\n- Show a watched screen share in the game overlay.\n- Choose which screen share to show and adjust its width.\n- Requires TeamSpeak Desktop 0.3.26 or newer.\n",
       "permissions": [
         "ui.menus",
         "ui.panels",
@@ -423,10 +423,10 @@
       "screenshots": [
         "media/omega.screenshare/banner.png"
       ],
-      "file": "packages/omega.screenshare/omega.screenshare-1.4.2.tar.gz",
-      "sha256": "dffeb6c3bec08c5377f69f22134da3e18be0e22fc03b6d8a0d85bd8c1f728950",
+      "file": "packages/omega.screenshare/omega.screenshare-1.5.0.tar.gz",
+      "sha256": "e4ae84670c6b3c2a4e8ec66704ed5c8794268557d4d4a5614a78a097dfa36af6",
       "size": 10240,
-      "updated": "2026-12-15T17:44:20.831Z"
+      "updated": "2026-12-15T20:56:10.275Z"
     },
     {
       "id": "ir.northvector.soundboard",
