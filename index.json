@@ -1,18 +1,16 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T17:44:20.843Z",
+  "generated": "2026-12-15T17:45:49.185Z",
   "app": {
-    "version": "0.3.27",
-    "published": "2026-12-09T13:44:50.496Z",
-    "notes": "- publish soundboard and screenshare updates\n- pass forced release flag",
-    "minVersion": "0.3.27",
+    "version": "0.3.28",
+    "published": "2026-12-15T17:45:49.174Z",
+    "notes": "- Add Linux support and enhancements for TeamSpeak Desktop client",
+    "minVersion": "0.3.28",
     "windows": {
-      "file": "app/0.3.27/teamspeak-desktop.exe.gz",
-      "urls": [
-        "https://github.com/northvector/tsdesktop-repo/releases/download/v0.3.27/teamspeak-desktop.exe.gz"
-      ],
-      "sha256": "dc221638791afae75b17a3f4afbe8308343f09399a3f4912be9446941d14693f",
-      "size": 19321698
+      "file": "app/0.3.28/teamspeak-desktop.exe.gz",
+      "urls": [],
+      "sha256": "d9ed89bc9e00473bca1daacad947acc30dbf9e24ca64b1c2e72d37f3c8fdc308",
+      "size": 18244002
     }
   },
   "packages": [
