@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T12:41:59.289Z",
+  "generated": "2026-12-16T14:38:23.758Z",
   "app": {
-    "version": "0.3.32",
-    "published": "2026-12-16T12:40:59.589Z",
-    "notes": "",
-    "minVersion": "0.3.32",
+    "version": "0.3.33",
+    "published": "2026-12-16T14:38:23.750Z",
+    "notes": "- reduce Windows desktop release size",
+    "minVersion": "0.3.33",
     "windows": {
-      "file": "app/0.3.32/teamspeak-desktop.exe.gz",
+      "file": "app/0.3.33/teamspeak-desktop.exe.gz",
       "urls": [],
-      "sha256": "31185b6186997fc49312f6af0d247ef0acb606723e92f4745e90514ee44946cd",
-      "size": 18314158
+      "sha256": "f03d65c85414f9f7342b5e80ec045ee2d7264f702d45b77d4516963a673b7e3b",
+      "size": 16588619
     }
   },
   "packages": [
