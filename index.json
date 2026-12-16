@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T12:40:59.599Z",
+  "generated": "2026-12-16T12:41:59.289Z",
   "app": {
     "version": "0.3.32",
     "published": "2026-12-16T12:40:59.589Z",
@@ -402,12 +402,12 @@
       "kind": "plugin",
       "name": "Screen Share",
       "author": "TeamSpeak Desktop examples",
-      "version": "1.6.0",
-      "apiVersion": "1.8",
-      "minApp": "0.3.30",
+      "version": "1.7.0",
+      "apiVersion": "1.9",
+      "minApp": "0.3.32",
       "summary": "Share your screen or camera with your channel",
       "description": "Share your screen or camera through OmeGa Meet. Each TeamSpeak tab keeps its own private channel room, and plugin users in the same channel join automatically.",
-      "changelog": "## 1.6.0\n\n- Show the TeamSpeak channel password and Meet room password in Settings.\n- Show the OBS WHIP URL and bearer token, with copy buttons and one-click OBS setup through its local WebSocket server.\n- Optionally update OBS when switching channels.\n\n## 1.5.1\n\n- Announce new channel screen shares in channel chat with a Watch screen share button.\n\n## 1.5.0\n\n- Keep each TeamSpeak server tab's Meet room and active shares open when switching tabs.\n- Protect automatic channel rooms with generated passwords and let plugin users in the same channel join automatically.\n- Keep optional passwords for rooms created manually.\n\n## 1.4.1\n\n- Show a watched screen share in the game overlay.\n- Choose which screen share to show and adjust its width.\n- Requires TeamSpeak Desktop 0.3.26 or newer.\n",
+      "changelog": "## 1.7.0\n\n- Remember the OBS WebSocket password, port and automatic channel updates, and save capture preferences when edited.\n- Add configurable global shortcuts on Windows for sharing the focused window or selected display through Screen Share.\n- Fit each monitor label to its preview and use the monitor ID to keep the picture paired with its label.\n\n## 1.6.0\n\n- Show the TeamSpeak channel password and Meet room password in Settings.\n- Show the OBS WHIP URL and bearer token, with copy buttons and one-click OBS setup through its local WebSocket server.\n- Optionally update OBS when switching channels.\n\n## 1.5.1\n\n- Announce new channel screen shares in channel chat with a Watch screen share button.\n\n## 1.5.0\n\n- Keep each TeamSpeak server tab's Meet room and active shares open when switching tabs.\n- Protect automatic channel rooms with generated passwords and let plugin users in the same channel join automatically.\n- Keep optional passwords for rooms created manually.\n\n## 1.4.1\n\n- Show a watched screen share in the game overlay.\n- Choose which screen share to show and adjust its width.\n- Requires TeamSpeak Desktop 0.3.26 or newer.\n",
       "permissions": [
         "ui.menus",
         "ui.panels",
@@ -416,7 +416,8 @@
         "media.capture",
         "chat.send",
         "channel.password",
-        "integration.obs"
+        "integration.obs",
+        "hotkeys"
       ],
       "tags": [
         "video",
@@ -426,10 +427,10 @@
       "screenshots": [
         "media/omega.screenshare/banner.png"
       ],
-      "file": "packages/omega.screenshare/omega.screenshare-1.6.0.tar.gz",
-      "sha256": "074ea532f5a7d884670315d2efee8408f5057a1f008b61de790ff434e2168f4d",
+      "file": "packages/omega.screenshare/omega.screenshare-1.7.0.tar.gz",
+      "sha256": "7d327c6ee5062f1902d7e94e58876aff68d85337cae0e9e3d72583db429c2596",
       "size": 10240,
-      "updated": "2026-12-16T11:10:58.018Z"
+      "updated": "2026-12-16T12:41:59.288Z"
     },
     {
       "id": "ir.northvector.soundboard",
