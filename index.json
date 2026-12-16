@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T11:10:00.362Z",
+  "generated": "2026-12-16T11:10:58.020Z",
   "app": {
     "version": "0.3.31",
     "published": "2026-12-16T11:10:00.353Z",
@@ -402,18 +402,21 @@
       "kind": "plugin",
       "name": "Screen Share",
       "author": "TeamSpeak Desktop examples",
-      "version": "1.5.0",
-      "apiVersion": "1.7",
-      "minApp": "0.3.28",
+      "version": "1.6.0",
+      "apiVersion": "1.8",
+      "minApp": "0.3.30",
       "summary": "Share your screen or camera with your channel",
       "description": "Share your screen or camera through OmeGa Meet. Each TeamSpeak tab keeps its own private channel room, and plugin users in the same channel join automatically.",
-      "changelog": "## 1.5.0\n\n- Keep each TeamSpeak server tab's Meet room and active shares open when switching tabs.\n- Protect automatic channel rooms with generated passwords and let plugin users in the same channel join automatically.\n- Keep optional passwords for rooms created manually.\n\n## 1.4.1\n\n- Show a watched screen share in the game overlay.\n- Choose which screen share to show and adjust its width.\n- Requires TeamSpeak Desktop 0.3.26 or newer.\n",
+      "changelog": "## 1.6.0\n\n- Show the TeamSpeak channel password and Meet room password in Settings.\n- Show the OBS WHIP URL and bearer token, with copy buttons and one-click OBS setup through its local WebSocket server.\n- Optionally update OBS when switching channels.\n\n## 1.5.1\n\n- Announce new channel screen shares in channel chat with a Watch screen share button.\n\n## 1.5.0\n\n- Keep each TeamSpeak server tab's Meet room and active shares open when switching tabs.\n- Protect automatic channel rooms with generated passwords and let plugin users in the same channel join automatically.\n- Keep optional passwords for rooms created manually.\n\n## 1.4.1\n\n- Show a watched screen share in the game overlay.\n- Choose which screen share to show and adjust its width.\n- Requires TeamSpeak Desktop 0.3.26 or newer.\n",
       "permissions": [
         "ui.menus",
         "ui.panels",
         "storage",
         "media.webrtc",
-        "media.capture"
+        "media.capture",
+        "chat.send",
+        "channel.password",
+        "integration.obs"
       ],
       "tags": [
         "video",
@@ -423,10 +426,10 @@
       "screenshots": [
         "media/omega.screenshare/banner.png"
       ],
-      "file": "packages/omega.screenshare/omega.screenshare-1.5.0.tar.gz",
-      "sha256": "e4ae84670c6b3c2a4e8ec66704ed5c8794268557d4d4a5614a78a097dfa36af6",
+      "file": "packages/omega.screenshare/omega.screenshare-1.6.0.tar.gz",
+      "sha256": "074ea532f5a7d884670315d2efee8408f5057a1f008b61de790ff434e2168f4d",
       "size": 10240,
-      "updated": "2026-12-15T20:56:10.275Z"
+      "updated": "2026-12-16T11:10:58.018Z"
     },
     {
       "id": "ir.northvector.soundboard",
