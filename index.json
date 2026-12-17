@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T14:38:23.758Z",
+  "generated": "2026-12-17T14:31:14.335Z",
   "app": {
-    "version": "0.3.33",
-    "published": "2026-12-16T14:38:23.750Z",
-    "notes": "- reduce Windows desktop release size",
-    "minVersion": "0.3.33",
+    "version": "0.3.34",
+    "published": "2026-12-17T14:31:14.327Z",
+    "notes": "- Add server migration tools for channels, groups, permissions, icons, and settings.\n- Improve multiplayer game controls and add single-player Ludo.\n- Improve Watch Together room and viewer controls.\n- Refine desktop connections, meeting media, tray indicators, and interface behavior.\r\n",
+    "minVersion": "0.3.34",
     "windows": {
-      "file": "app/0.3.33/teamspeak-desktop.exe.gz",
+      "file": "app/0.3.34/teamspeak-desktop.exe.gz",
       "urls": [],
-      "sha256": "f03d65c85414f9f7342b5e80ec045ee2d7264f702d45b77d4516963a673b7e3b",
-      "size": 16588619
+      "sha256": "b214e436f719673a4cfa1729e55c0bae7d147501e69ce46cf07b17c27d2b77d3",
+      "size": 16641975
     }
   },
   "packages": [
