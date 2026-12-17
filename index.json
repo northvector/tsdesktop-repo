@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T14:31:14.335Z",
+  "generated": "2026-12-17T14:32:20.293Z",
   "app": {
     "version": "0.3.34",
     "published": "2026-12-17T14:31:14.327Z",
@@ -49,12 +49,12 @@
       "kind": "plugin",
       "name": "Card Table",
       "author": "TeamSpeak Desktop examples",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "apiVersion": "1.6",
       "minApp": "",
       "summary": "Blackjack, Crazy Eights and Judgement for 1-4 players",
       "description": "Play cards with up to three other TeamSpeak Desktop users: Blackjack against the dealer (alone or together), Crazy Eights and Judgement. Invite people from your servers to play or to watch, wait until everyone is connected, then deal. Someone who leaves can be invited back to their seat. Moves go straight between you, end-to-end encrypted (through the TeamSpeak server only when no direct route exists), and nobody receives cards they shouldn't see. Cards: Byron Knoll's public-domain Vector Playing Cards; sounds: Kenney's Casino Audio (CC0).",
-      "changelog": "",
+      "changelog": "## 1.1.2\n\n- Let players vote to remove someone from a table; the host can remove a player directly.\n- Let a disconnected player rejoin the host's table and return to their seat.\n",
       "permissions": [
         "ui.menus",
         "ui.windows",
@@ -69,10 +69,10 @@
       "screenshots": [
         "media/ir.northvector.cards/banner.png"
       ],
-      "file": "packages/ir.northvector.cards/ir.northvector.cards-1.1.1.tar.gz",
-      "sha256": "f526268eee80d2727e0f95c9128775670b3eef914adf8c208da56aa93c39fea3",
-      "size": 2130967,
-      "updated": "2026-11-14T10:04:37.563Z"
+      "file": "packages/ir.northvector.cards/ir.northvector.cards-1.1.2.tar.gz",
+      "sha256": "8e0cab988655f7460cc67fbf0d507ff07b75628afe39badeaeb13a3734ccd53f",
+      "size": 2140160,
+      "updated": "2026-12-17T14:32:20.243Z"
     },
     {
       "id": "ir.northvector.classicts3",
@@ -312,12 +312,12 @@
       "kind": "plugin",
       "name": "Ludo",
       "author": "TeamSpeak Desktop examples",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "apiVersion": "1.6",
       "minApp": "",
-      "summary": "Ludo for 2-8 players on your server",
-      "description": "Play Ludo with up to seven other TeamSpeak Desktop users (five or more get a bigger board). Invite people from your servers, wait until everyone is connected, then roll. Moves go straight between you, end-to-end encrypted (through the TeamSpeak server only when no direct route exists). Invite others to watch; leaving a game in progress asks first.",
-      "changelog": "",
+      "summary": "Single-player and multiplayer Ludo",
+      "description": "Play Ludo alone against the computer or with up to seven other TeamSpeak Desktop users (five or more get a bigger board). Multiplayer moves go straight between you, end-to-end encrypted (through the TeamSpeak server only when no direct route exists). Invite others to watch; leaving a game in progress asks first.",
+      "changelog": "## 1.7.0\n\n- Add single-player games against the computer.\n- Keep games moving when a player disconnects, and let them rejoin their seat.\n- Let players vote to remove someone from a game; the host can remove a player directly.\n",
       "permissions": [
         "ui.menus",
         "ui.windows",
@@ -332,10 +332,37 @@
       "screenshots": [
         "media/ir.northvector.ludo/banner.png"
       ],
-      "file": "packages/ir.northvector.ludo/ir.northvector.ludo-1.6.0.tar.gz",
-      "sha256": "beb327b27d767cd24800db1a782bb60c1fb79e883b838fc99247698a37247037",
-      "size": 894209,
-      "updated": "2026-11-14T15:30:52.823Z"
+      "file": "packages/ir.northvector.ludo/ir.northvector.ludo-1.7.0.tar.gz",
+      "sha256": "560bedac344480c43ba37a15d70cb47f6a95e3b6288ce6fe2a3d53a7576a37ac",
+      "size": 901120,
+      "updated": "2026-12-17T14:32:20.272Z"
+    },
+    {
+      "id": "ir.northvector.migrate-server",
+      "kind": "plugin",
+      "name": "Migrate server",
+      "author": "TeamSpeak Desktop examples",
+      "version": "1.0.0",
+      "apiVersion": "1.9",
+      "minApp": "0.3.34",
+      "summary": "Copy server structure and permissions",
+      "description": "Copy channel hierarchy, icon files, channel and group permissions, and server settings between two connected servers. Existing target channels and groups with matching names are reused. Optional target cleanup can delete all target channels after confirmation.",
+      "changelog": "## 1.0.0\n\n- Copy channels, icons, groups, permissions, and server settings between connected servers.\n- Reuse matching channels and groups in the target server, with optional confirmed channel cleanup.\n",
+      "permissions": [
+        "ui.menus",
+        "ui.windows",
+        "server.admin"
+      ],
+      "tags": [
+        "admin",
+        "migration"
+      ],
+      "icon": "",
+      "screenshots": [],
+      "file": "packages/ir.northvector.migrate-server/ir.northvector.migrate-server-1.0.0.tar.gz",
+      "sha256": "fcf994b965609dbc416f06cc0866de029cc2341db4cb59e7aaca62ed89d310c4",
+      "size": 10240,
+      "updated": "2026-12-17T14:32:20.293Z"
     },
     {
       "id": "ir.northvector.polls",
@@ -472,12 +499,12 @@
       "kind": "plugin",
       "name": "Watch together",
       "author": "TeamSpeak Desktop examples",
-      "version": "1.2.6",
+      "version": "1.2.7",
       "apiVersion": "1.3",
       "minApp": "0.2.6",
       "summary": "Watch videos with your channel, in sync",
       "description": "Watch a video with your channel, in step: share a video address or public YouTube URL and everyone who joins plays it at the same moment, pausing and seeking together. YouTube needs yt-dlp, downloaded and verified on first use without signing in. Each viewer picks their own audio track and subtitles; subtitle files can be shared too. Plays in the app (ffmpeg) or in VLC.",
-      "changelog": "",
+      "changelog": "## 1.2.7\n\n- Show who is watching and let the host remove a viewer.\n- Let viewers vote to remove someone from the room.\n- Give the host control over whether viewers can pause or seek.\n",
       "permissions": [
         "ui.menus",
         "ui.windows",
@@ -492,10 +519,10 @@
       "screenshots": [
         "media/ir.northvector.watchtogether/banner.png"
       ],
-      "file": "packages/ir.northvector.watchtogether/ir.northvector.watchtogether-1.2.6.tar.gz",
-      "sha256": "9e73fc4290b8d35993b9277da3e39580f7347b7947547c34c2b2980fdd6ac599",
+      "file": "packages/ir.northvector.watchtogether/ir.northvector.watchtogether-1.2.7.tar.gz",
+      "sha256": "f1e8b49eb5bae45d2f1a189fac101f8603b383248b929c6e20bb1a558a7307f4",
       "size": 20480,
-      "updated": "2026-12-15T17:44:20.843Z"
+      "updated": "2026-12-17T14:32:20.284Z"
     },
     {
       "id": "ir.northvector.xo",
