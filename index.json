@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T14:32:20.293Z",
+  "generated": "2026-12-18T17:24:10.763Z",
   "app": {
-    "version": "0.3.34",
-    "published": "2026-12-17T14:31:14.327Z",
-    "notes": "- Add server migration tools for channels, groups, permissions, icons, and settings.\n- Improve multiplayer game controls and add single-player Ludo.\n- Improve Watch Together room and viewer controls.\n- Refine desktop connections, meeting media, tray indicators, and interface behavior.\r\n",
-    "minVersion": "0.3.34",
+    "version": "0.3.35",
+    "published": "2026-12-18T17:24:10.755Z",
+    "notes": "- MegaBugs :D\n- Ui fixes",
+    "minVersion": "0.3.35",
     "windows": {
-      "file": "app/0.3.34/teamspeak-desktop.exe.gz",
+      "file": "app/0.3.35/teamspeak-desktop.exe.gz",
       "urls": [],
-      "sha256": "b214e436f719673a4cfa1729e55c0bae7d147501e69ce46cf07b17c27d2b77d3",
-      "size": 16641975
+      "sha256": "2a899cd3289fceb44f7a55c3e1440a05af77d0846411501579e64d18cef85f08",
+      "size": 16804252
     }
   },
   "packages": [
