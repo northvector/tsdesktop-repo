@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T17:24:10.763Z",
+  "generated": "2026-12-20T22:12:24.353Z",
   "app": {
-    "version": "0.3.35",
-    "published": "2026-12-18T17:24:10.755Z",
-    "notes": "- MegaBugs :D\n- Ui fixes",
-    "minVersion": "0.3.35",
+    "version": "0.3.36",
+    "published": "2026-12-20T22:12:24.344Z",
+    "notes": "- fixes and ui improvements\n- fixes\n- fixes\n- Revert \"Remove PlayStation controller features\"\n- Remove PlayStation controller features",
+    "minVersion": "0.3.36",
     "windows": {
-      "file": "app/0.3.35/teamspeak-desktop.exe.gz",
+      "file": "app/0.3.36/teamspeak-desktop.exe.gz",
       "urls": [],
-      "sha256": "2a899cd3289fceb44f7a55c3e1440a05af77d0846411501579e64d18cef85f08",
-      "size": 16804252
+      "sha256": "e424c89afef757e678fb78e97bf72f19de69affd7c13642641b337113018776e",
+      "size": 16842782
     }
   },
   "packages": [
