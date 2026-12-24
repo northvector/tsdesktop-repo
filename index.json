@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T13:05:48.340Z",
+  "generated": "2026-12-24T20:02:57.966Z",
   "app": {
-    "version": "0.3.38",
-    "published": "2026-12-22T13:05:48.331Z",
-    "notes": "- Clearer voice on bad connections: buffering adapts to each speaker's jitter, and lost packets are rebuilt better\n- Voice, push-to-talk and hotkeys stay responsive while a game keeps the CPU busy\n- More reliable global hotkeys in games, with a warning and a restart button for games running as administrator\n- Screen shares adapt their bit rate to the connection and recover faster from lost packets\n- See who in your channel is watching your screen share, also in the overlay\n- Watch a screen share fullscreen straight from its chat message\n- New volume control for watched streams\n- Overlay: choose the font and text size, preview it, and it stays clear of AMD's performance overlay\n- Middle-click someone to see their connection, with ping and packet loss graphs\n- After a required update, marketplace plugins and themes are updated too\n",
-    "minVersion": "0.3.38",
+    "version": "0.3.39",
+    "published": "2026-12-24T20:02:57.958Z",
+    "notes": "- Screen shares keep going after a UAC prompt, the lock screen or a display mode change\n- Stopping one screen share no longer freezes another share of the same screen\n- Low frame rate shares (1–5 fps) stay smooth for viewers, with sharper small text\n- Fix a crash when opening some dialogs while a screen reader or another accessibility tool is running\n",
+    "minVersion": "0.3.39",
     "windows": {
-      "file": "app/0.3.38/teamspeak-desktop.exe.gz",
+      "file": "app/0.3.39/teamspeak-desktop.exe.gz",
       "urls": [],
-      "sha256": "eb20b1128669fa11e7362706a88a1f11b3fe1a065d1ed81357f79b1f836a4063",
-      "size": 17713633
+      "sha256": "08630a68cea3515d4b06717f2e0f49afef169db5d2983809bbae502d5058777e",
+      "size": 17700592
     }
   },
   "packages": [
