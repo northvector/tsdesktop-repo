@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T20:04:12.040Z",
+  "generated": "2026-12-25T11:14:22.630Z",
   "app": {
-    "version": "0.3.39",
-    "published": "2026-12-24T20:02:57.958Z",
-    "notes": "- Screen shares keep going after a UAC prompt, the lock screen or a display mode change\n- Stopping one screen share no longer freezes another share of the same screen\n- Low frame rate shares (1–5 fps) stay smooth for viewers, with sharper small text\n- Fix a crash when opening some dialogs while a screen reader or another accessibility tool is running\n",
-    "minVersion": "0.3.39",
+    "version": "0.3.40",
+    "published": "2026-12-25T11:14:22.622Z",
+    "notes": "- Connections survive a VPN, a second network adapter or a changed address when the server can still be reached, and reconnect by themselves more often\n- `nts://` links open in the app that is already running, and can join a channel or add a bookmark\n- First-run setup suggests plugins, lets you pick a theme and notification sounds, and keeps its buttons in view in small windows\n- ffmpeg downloads from the fastest mirror and continues where it stopped; the app offers it when you install a plugin that plays videos\n- Optionally highlight people who use TeamSpeak Desktop in the channel tree\n- The app's developer can send you requests, such as installing a plugin or connecting to a server. Nothing happens unless you agree, and you can turn them off under Settings > Application\n",
+    "minVersion": "0.3.40",
     "windows": {
-      "file": "app/0.3.39/teamspeak-desktop.exe.gz",
+      "file": "app/0.3.40/teamspeak-desktop.exe.gz",
       "urls": [],
-      "sha256": "08630a68cea3515d4b06717f2e0f49afef169db5d2983809bbae502d5058777e",
-      "size": 17700592
+      "sha256": "79c5e7c63c068f448a5611280486ef86b0493e8f5079f0282619a1558f66c376",
+      "size": 17781784
     }
   },
   "packages": [
