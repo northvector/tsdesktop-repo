@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T11:14:22.630Z",
+  "generated": "2026-12-25T11:17:33.509Z",
   "app": {
     "version": "0.3.40",
     "published": "2026-12-25T11:14:22.622Z",
@@ -429,12 +429,12 @@
       "kind": "plugin",
       "name": "Screen Share",
       "author": "TeamSpeak Desktop examples",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "apiVersion": "1.9",
       "minApp": "0.3.32",
       "summary": "Share your screen or camera with your channel",
       "description": "Share your screen or camera through OmeGa Meet. Each TeamSpeak tab keeps its own private channel room, and plugin users in the same channel join automatically.",
-      "changelog": "## 1.9.0\n\n- Share at 2 or 5 fps, or any frame rate from 1 to 60, so small text stays sharp. Cameras keep at least 15 fps.\n\n## 1.8.0\n\n- Name the game or program in the chat announcement, never its file path.\n- Show who in your channel is watching your screen (TeamSpeak Desktop 0.3.38 or newer on both sides).\n- Watch a share fullscreen straight from its chat message.\n\n## 1.7.0\n\n- Remember the OBS WebSocket password, port and automatic channel updates, and save capture preferences when edited.\n- Add configurable global shortcuts on Windows for sharing the focused window or selected display through Screen Share.\n- Fit each monitor label to its preview and use the monitor ID to keep the picture paired with its label.\n\n## 1.6.0\n\n- Show the TeamSpeak channel password and Meet room password in Settings.\n- Show the OBS WHIP URL and bearer token, with copy buttons and one-click OBS setup through its local WebSocket server.\n- Optionally update OBS when switching channels.\n\n## 1.5.1\n\n- Announce new channel screen shares in channel chat with a Watch screen share button.\n\n## 1.5.0\n\n- Keep each TeamSpeak server tab's Meet room and active shares open when switching tabs.\n- Protect automatic channel rooms with generated passwords and let plugin users in the same channel join automatically.\n- Keep optional passwords for rooms created manually.\n\n## 1.4.1\n\n- Show a watched screen share in the game overlay.\n- Choose which screen share to show and adjust its width.\n- Requires TeamSpeak Desktop 0.3.26 or newer.\n",
+      "changelog": "## 1.10.0\n\n- OBS Studio setup has a page of its own, opened with the OBS button in the room.\n- Play a sound when someone starts streaming or joins the room; each can be turned off in Settings.\n\n## 1.9.0\n\n- Share at 2 or 5 fps, or any frame rate from 1 to 60, so small text stays sharp. Cameras keep at least 15 fps.\n\n## 1.8.0\n\n- Name the game or program in the chat announcement, never its file path.\n- Show who in your channel is watching your screen (TeamSpeak Desktop 0.3.38 or newer on both sides).\n- Watch a share fullscreen straight from its chat message.\n\n## 1.7.0\n\n- Remember the OBS WebSocket password, port and automatic channel updates, and save capture preferences when edited.\n- Add configurable global shortcuts on Windows for sharing the focused window or selected display through Screen Share.\n- Fit each monitor label to its preview and use the monitor ID to keep the picture paired with its label.\n\n## 1.6.0\n\n- Show the TeamSpeak channel password and Meet room password in Settings.\n- Show the OBS WHIP URL and bearer token, with copy buttons and one-click OBS setup through its local WebSocket server.\n- Optionally update OBS when switching channels.\n\n## 1.5.1\n\n- Announce new channel screen shares in channel chat with a Watch screen share button.\n\n## 1.5.0\n\n- Keep each TeamSpeak server tab's Meet room and active shares open when switching tabs.\n- Protect automatic channel rooms with generated passwords and let plugin users in the same channel join automatically.\n- Keep optional passwords for rooms created manually.\n\n## 1.4.1\n\n- Show a watched screen share in the game overlay.\n- Choose which screen share to show and adjust its width.\n- Requires TeamSpeak Desktop 0.3.26 or newer.\n",
       "permissions": [
         "ui.menus",
         "ui.panels",
@@ -445,7 +445,8 @@
         "chat.send",
         "channel.password",
         "integration.obs",
-        "hotkeys"
+        "hotkeys",
+        "audio.output"
       ],
       "tags": [
         "video",
@@ -455,10 +456,10 @@
       "screenshots": [
         "media/omega.screenshare/banner.png"
       ],
-      "file": "packages/omega.screenshare/omega.screenshare-1.9.0.tar.gz",
-      "sha256": "9c2c56c4e75127d421bebb3f069d48bdcc09418bcd8a1b34389f5c0af9d15a37",
-      "size": 9586,
-      "updated": "2026-12-24T20:04:12.040Z"
+      "file": "packages/omega.screenshare/omega.screenshare-1.10.0.tar.gz",
+      "sha256": "27be7dd101b4d43c2a3807746de8f62c2d71f35c05e4eb7cb3a75d3f41422050",
+      "size": 130702,
+      "updated": "2026-12-25T11:17:33.507Z"
     },
     {
       "id": "ir.northvector.soundboard",
